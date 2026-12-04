@@ -1,12 +1,12 @@
 
-Vighnesh Temkar
-Electronics engineer building PCBs and firmware for robots and drones.
-B.E. Electronics Engineering, Terna Engineering College (class of 2027) · Mumbai, India
-
-I like the hardware end of a project: schematic, layout, a board in my hands, then firmware and testing until it works. Right now that means KiCad, bare-metal STM32, and working toward a flight controller of my own.
-
+Vighnesh Temkar<br />
+Electronics engineer building PCBs and firmware for robots and drones.<br />
+B.E. Electronics Engineering, Terna Engineering College (class of 2027) · Mumbai, India<br />
+<br />
+I like the hardware end of a project: schematic, layout, a board in my hands, then firmware and testing until it works. Right now that means KiCad, bare-metal STM32, and working toward a flight controller of my own.<br />
+<br />
 <p> <img src="images/line-follower-robot.jpg.jpeg" width="24%" alt="Line follower robot"> <img src="images/arc16-ir-sensor-array.jpg" width="24%" alt="16-channel IR sensor array PCB"> <img src="images/5inch-fpv-quadcopter.jpeg" width="24%" alt="5-inch FPV quadcopter"> <img src="images/rc-trimaran (2).gif" width="24%" alt="RC trimaran at Aquawar, IIT Guwahati"> </p>
-Featured builds
+Featured builds<br />
 Project	What it is	Tools<br />
 16-channel IR sensor array	2-layer board: 16 ITR8307 reflective sensors read through a 16-channel analog multiplexer, made for my next line follower	KiCad 9 · STM32<br />
 Line follower robots, V1 → V4	Three versions so far, from boom-arm perfboard prototypes to a compact 3D-printed chassis, with PID steering. V4 (in progress) targets under 250 g and is designed to handle false routes	Arduino Nano · TB6612FNG · Fusion 360<br />
