@@ -14,12 +14,13 @@ Project	What it is	Tools<br />
 Line follower robots, V1 → V4	Three versions so far, from boom-arm perfboard prototypes to a compact 3D-printed chassis, with PID steering. V4 (in progress) targets under 250 g and is designed to handle false routes	Arduino Nano · TB6612FNG · Fusion 360<br />
 <br />
 Flight controller from scratch (in progress)	Black Pill + MPU6050 prototype first, then a custom STM32F405 board	STM32 · embedded C · KiCad<br />
+<br />
 RC trimaran, Aquawar at IIT Guwahati	6.7 kg RC boat for Team Quintet: PVC centre hull with two outriggers, geared brushed drive, pneumatic mechanism with air tank and solenoid valves	RC electronics · pneumatics<br />
 <br />
 5-inch FPV quadcopter	Built on a DarkMatter stack, with receiver binding and iBUS control	FPV · soldering<br />
 Open source<br />
 <br />
-Project OAQ: portable open-source air-quality monitor built for FOSSHACK 2026. I wrote early ESP32-C3 firmware for it with ai assistance: SDS011 and ZH03 particulate sensors over UART, DHT22, analog CO sensing, OLED display, buzzer alerts, BLE, and an AQI calculation from PM2.5/PM10. <br />
+Project OAQ: portable open-source air-quality monitor built for FOSSHACK 2026. I wrote early ESP32-C3 firmware for it with ai assistance. SDS011 and ZH03 particulate sensors over UART, DHT22, analog CO sensing, OLED display, buzzer alerts, BLE, and an AQI calculation from PM2.5/PM10. <br />
 <br />
 SIMP Robot: desk robot that reacts to indoor air. I wrote its ESP32 + SGP41 VOC firmware with ai assistance, including an animated OLED face whose expression follows the air quality.<br />
 <br />
