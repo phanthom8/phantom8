@@ -18,6 +18,7 @@ Flight controller from scratch (in progress)	Black Pill + MPU6050 prototype firs
 RC trimaran, Aquawar at IIT Guwahati	6.7 kg RC boat for Team Quintet: PVC centre hull with two outriggers, geared brushed drive, pneumatic mechanism with air tank and solenoid valves	RC electronics · pneumatics<br />
 <br />
 5-inch FPV quadcopter	Built on a DarkMatter stack, with receiver binding and iBUS control	FPV · soldering<br />
+<br />
 Open source<br />
 <br />
 Project OAQ: portable open-source air-quality monitor built for FOSSHACK 2026. I wrote early ESP32-C3 firmware for it with ai assistance. SDS011 and ZH03 particulate sensors over UART, DHT22, analog CO sensing, OLED display, buzzer alerts, BLE, and an AQI calculation from PM2.5/PM10. <br />
@@ -42,5 +43,3 @@ Contact<br />
 Open to embedded, PCB design and hardware internships in Mumbai, Navi Mumbai and Thane. <br />
 LinkedIn:- <br />
 Email:- temkarvighnesh8@gmail.com
-
-557 words · ≈963 tokens
