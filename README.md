@@ -5,7 +5,7 @@ B.E. Electronics Engineering, Terna Engineering College (class of 2027) · Mumba
 
 I like the hardware end of a project: schematic, layout, a board in my hands, then firmware and testing until it works. Right now that means KiCad, bare-metal STM32, and working toward a flight controller of my own.
 
-<p> <img src="images/line-follower-robot.jpg.jpeg" width="24%" alt="Line follower robot"> <img src="images/ir-sensor-array.jpg" width="24%" alt="16-channel IR sensor array PCB"> <img src="images/fpv-quad.jpg" width="24%" alt="5-inch FPV quadcopter"> <img src="images/rc-trimaran.jpg" width="24%" alt="RC trimaran at Aquawar, IIT Guwahati"> </p>
+<p> <img src="images/line-follower-robot.jpg.jpeg" width="24%" alt="Line follower robot"> <img src="images/arc16-ir-sensor-array.jpg" width="24%" alt="16-channel IR sensor array PCB"> <img src="images/fpv-quad.jpg" width="24%" alt="5-inch FPV quadcopter"> <img src="images/rc-trimaran.jpg" width="24%" alt="RC trimaran at Aquawar, IIT Guwahati"> </p>
 Featured builds
 Project	What it is	Tools<br />
 16-channel IR sensor array	2-layer board: 16 ITR8307 reflective sensors read through a 16-channel analog multiplexer, made for my next line follower	KiCad 9 · STM32<br />
